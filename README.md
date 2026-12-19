@@ -6,7 +6,7 @@ Automatización de tareas repetitivas de empresa con revisión humana de excepci
 
 ## Empieza aquí
 
-**[Portfolio de automatización](https://github.com/Ali-Abbali/portfolio-automatizacion-administrativa)** — 14 proyectos funcionales y ejecutables con datos de ejemplo.
+**[Portfolio de automatización](https://github.com/Ali-Abbali/portfolio-automatizacion-administrativa)** — 18 proyectos funcionales y ejecutables con datos de ejemplo.
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
